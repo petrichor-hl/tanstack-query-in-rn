@@ -23,6 +23,8 @@ export default function Index() {
           router.push("/todo-list-page-based-pagination?_page=1&_limit=15")
         }
       />
+
+      <AppButton title="All Posts" onPress={() => router.push("/posts")} />
     </View>
   );
 }
